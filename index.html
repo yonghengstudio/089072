@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d1b">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="description" content="089072 — A small corner of the internet.">
+<title>089072 — A small corner of the internet</title>
+<style>
+:root{color-scheme:dark;--text:#f5f7ff;--muted:#aab3ca;--glass:rgba(255,255,255,.075);--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:#090d1b;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-25%;z-index:-2;background:radial-gradient(ellipse at 18% 20%,rgba(96,77,220,.42),transparent 34%),radial-gradient(ellipse at 82% 28%,rgba(22,180,190,.27),transparent 32%),radial-gradient(ellipse at 55% 90%,rgba(171,73,170,.25),transparent 36%);filter:blur(24px);animation:aurora 18s ease-in-out infinite alternate}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.16;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+@keyframes aurora{to{transform:translate3d(3%, -2%,0) scale(1.08);filter:blur(35px)}}@keyframes float{50%{transform:translateY(-9px)}}@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+header{width:min(1120px,calc(100% - 40px));margin:auto;padding:26px 0;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;letter-spacing:.18em;font-size:15px}.lang{display:flex;gap:6px;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(5,9,22,.38);backdrop-filter:blur(16px)}
+.lang button{border:0;background:transparent;color:var(--muted);padding:8px 12px;border-radius:999px;font:inherit;font-size:12px;cursor:pointer;transition:.2s}.lang button.active,.lang button:hover{background:rgba(255,255,255,.14);color:white}
+main{width:min(1120px,calc(100% - 40px));margin:auto}.hero{min-height:calc(86vh - 70px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:65px 0 90px;animation:fade .9s ease both}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:#d4dcf3;background:rgba(255,255,255,.055);font-size:12px;letter-spacing:.08em}
+.dot{width:7px;height:7px;border-radius:50%;background:#69e6bd;box-shadow:0 0 13px #69e6bd}
+h1{font-size:clamp(64px,13vw,142px);line-height:.95;letter-spacing:-.085em;margin:30px 0 20px;font-weight:850;background:linear-gradient(115deg,#fff 15%,#c9c4ff 48%,#83e9e4 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:clamp(17px,2.5vw,23px);color:#e0e5f4;margin:0 0 13px}.description{max-width:570px;color:var(--muted);font-size:15px;line-height:1.85;margin:0 auto}
+.actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap;justify-content:center}.btn{padding:12px 19px;border-radius:999px;border:1px solid var(--line);color:white;text-decoration:none;font-size:13px;transition:transform .2s,background .2s;background:rgba(255,255,255,.07)}.btn.primary{background:#f4f5ff;color:#111629;border-color:#f4f5ff;font-weight:700}.btn:hover{transform:translateY(-3px);background:rgba(255,255,255,.16)}.btn.primary:hover{background:white}
+.orbit{width:116px;height:116px;border:1px solid rgba(255,255,255,.18);border-radius:50%;margin-top:62px;position:relative;display:grid;place-items:center;animation:float 5s ease-in-out infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;inset:13px}.orbit:after{inset:-13px;border-style:dashed;animation:spin 28s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.orbit span{font-size:27px;color:#d8eaff}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-bottom:80px}.tile{border:1px solid var(--line);border-radius:19px;padding:23px;background:var(--glass);backdrop-filter:blur(18px);min-height:142px;transition:transform .25s,border-color .25s}.tile:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.3)}.tile .num{font-size:11px;color:#8f9bb8;letter-spacing:.16em}.tile h2{font-size:16px;margin:14px 0 7px}.tile p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+footer{border-top:1px solid rgba(255,255,255,.1);padding:22px 0 30px;color:#8791aa;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:700px){header{padding:20px 0}.hero{min-height:76vh;padding:45px 0 65px}.info{grid-template-columns:1fr;padding-bottom:50px}.tile{min-height:unset}.orbit{margin-top:45px}footer{flex-direction:column} }
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="logo">089072<span style="color:#82e6df">.</span></div>
+<nav class="lang" aria-label="Language"><button class="active" data-lang="zh">中文</button><button data-lang="en">EN</button><button data-lang="es">ES</button></nav></header>
+<main>
+<section class="hero">
+<div class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">一个正在生长的小角落</span></div>
+<h1>089072</h1>
+<p class="subtitle" data-i18n="subtitle">欢迎来到这里。</p>
+<p class="description" data-i18n="description">这是一个属于网络的小小空间。记录想法，尝试新事物，也让未来有更多可能。</p>
+<div class="actions"><a class="btn primary" href="#about" data-i18n="explore">探索这个空间</a><a class="btn" href="mailto:hello@089072.xyz" data-i18n="contact">联系</a></div>
+<div class="orbit" aria-hidden="true"><span>✦</span></div>
+</section>
+<section class="info" id="about">
+<article class="tile"><div class="num">01 / ABOUT</div><h2 data-i18n="card1title">关于这里</h2><p data-i18n="card1text">一个持续建设中的个人网络空间，简单、开放，并保持好奇。</p></article>
+<article class="tile"><div class="num">02 / PROJECTS</div><h2 data-i18n="card2title">正在探索</h2><p data-i18n="card2text">从网页到技术实验，把想法逐步变成真实的项目。</p></article>
+<article class="tile"><div class="num">03 / FUTURE</div><h2 data-i18n="card3title">未来可期</h2><p data-i18n="card3text">这里还在不断更新。新的内容与功能会在准备好后出现。</p></article>
+</section>
+<footer><span>© <span id="year"></span> 089072</span><span data-i18n="footer">由好奇心驱动 · 持续构建中</span></footer>
+</main>
+<script>
+const words={
+zh:{eyebrow:"一个正在生长的小角落",subtitle:"欢迎来到这里。",description:"这是一个属于网络的小小空间。记录想法，尝试新事物，也让未来有更多可能。",explore:"探索这个空间",contact:"联系",card1title:"关于这里",card1text:"一个持续建设中的个人网络空间，简单、开放，并保持好奇。",card2title:"正在探索",card2text:"从网页到技术实验，把想法逐步变成真实的项目。",card3title:"未来可期",card3text:"这里还在不断更新。新的内容与功能会在准备好后出现。",footer:"由好奇心驱动 · 持续构建中"},
+en:{eyebrow:"A little corner, still growing",subtitle:"Welcome. You're right on time.",description:"A small space on the internet to collect ideas, explore new things, and leave room for what comes next.",explore:"Explore this space",contact:"Contact",card1title:"About",card1text:"A personal corner of the web, built with simplicity, openness, and curiosity.",card2title:"Exploring",card2text:"From web experiments to technology projects — turning ideas into reality.",card3title:"What's next",card3text:"This space is a work in progress. New things will arrive when they're ready.",footer:"Made with curiosity · Always in progress"},
+es:{eyebrow:"Un pequeño espacio en crecimiento",subtitle:"Bienvenido. Llegaste justo a tiempo.",description:"Un pequeño rincón de internet para guardar ideas, explorar cosas nuevas y dejar espacio para lo que viene.",explore:"Explorar este espacio",contact:"Contacto",card1title:"Acerca de",card1text:"Un espacio personal en la web, creado con sencillez, apertura y curiosidad.",card2title:"Explorando",card2text:"De experimentos web a proyectos tecnológicos: convertir ideas en realidad.",card3title:"Lo que viene",card3text:"Este espacio sigue en construcción. Habrá novedades cuando estén listas.",footer:"Hecho con curiosidad · En constante construcción"}
+};
+function setLang(lang){document.documentElement.lang=lang==="zh"?"zh-CN":lang;document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(words[lang][k])el.textContent=words[lang][k]});document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));try{localStorage.setItem("089072-lang",lang)}catch(e){}}
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+let initial="zh";try{const saved=localStorage.getItem("089072-lang");if(saved&&words[saved])initial=saved}catch(e){}setLang(initial);document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
