@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://089072.xyz/sitemap.xml
